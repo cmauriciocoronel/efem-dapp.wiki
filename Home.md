@@ -1,2 +1,0 @@
-# El Futuro está en el Monte
-
